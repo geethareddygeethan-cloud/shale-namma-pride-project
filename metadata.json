@@ -1,0 +1,10 @@
+{
+  "name": "Shale-Namma Pride",
+  "description": "A school transparency portal for government schools to showcase daily life, meals, and facilities to parents.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "firebase"
+  ]
+}
